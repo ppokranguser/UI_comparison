@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">UIcomparison</string>
+    <string name="service_description">UIComparison Stage Detector Service</string>
+
+</resources>
